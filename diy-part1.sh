@@ -1,18 +1,4 @@
 #!/bin/bash
-#
-# https://github.com/P3TERX/Actions-OpenWrt
-# File name: diy-part1.sh
-# Description: OpenWrt DIY script part 1 (Before Update feeds)
-#
-# Copyright (c) 2019-2024 P3TERX <https://p3terx.com>
-#
-# This is free software, licensed under the MIT License.
-# See /LICENSE for more information.
-#
-
-# Uncomment a feed source
-#sed -i 's/^#\(.*helloworld\)/\1/' feeds.conf.default
-
-# Add a feed source
-echo 'src-git helloworld https://github.com/fw876/helloworld' >>feeds.conf.default
-#echo 'src-git passwall https://github.com/xiaorouji/openwrt-passwall' >>feeds.conf.default
+# 在 feeds 更新前追加源，注意指定 25.12 兼容分支
+# echo 'src-git xxx https://github.com/xxx/packages;openwrt-25.12' >> feeds.conf.default
+# git clone --depth=1 -b openwrt-25.12 https://github.com/xxx/luci-app-xxx.git package/luci-app-xxx
